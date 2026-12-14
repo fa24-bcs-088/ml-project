@@ -1,0 +1,106 @@
+table,model,metric,paper,ours,difference
+Table 4,Random forests,MCC,0.384,0.358,-0.026
+Table 4,Random forests,F1,0.547,0.526,-0.021
+Table 4,Random forests,accuracy,0.74,0.73,-0.01
+Table 4,Random forests,TP_rate,0.491,0.479,-0.012
+Table 4,Random forests,TN_rate,0.864,0.855,-0.009
+Table 4,Random forests,PR_AUC,0.657,0.64,-0.017
+Table 4,Random forests,ROC_AUC,0.8,0.787,-0.013
+Table 4,Decision tree,MCC,0.376,0.378,0.002
+Table 4,Decision tree,F1,0.554,0.549,-0.005
+Table 4,Decision tree,accuracy,0.737,0.731,-0.006
+Table 4,Decision tree,TP_rate,0.532,0.536,0.004
+Table 4,Decision tree,TN_rate,0.831,0.829,-0.002
+Table 4,Decision tree,PR_AUC,0.506,0.548,0.042
+Table 4,Decision tree,ROC_AUC,0.681,0.739,0.058
+Table 4,Gradient boosting,MCC,0.367,0.376,0.009
+Table 4,Gradient boosting,F1,0.527,0.533,0.006
+Table 4,Gradient boosting,accuracy,0.738,0.737,-0.001
+Table 4,Gradient boosting,TP_rate,0.477,0.49,0.013
+Table 4,Gradient boosting,TN_rate,0.86,0.86,0.0
+Table 4,Gradient boosting,PR_AUC,0.594,0.575,-0.019
+Table 4,Gradient boosting,ROC_AUC,0.754,0.757,0.003
+Table 4,Linear regression,MCC,0.332,0.357,0.025
+Table 4,Linear regression,F1,0.475,0.493,0.018
+Table 4,Linear regression,accuracy,0.73,0.737,0.007
+Table 4,Linear regression,TP_rate,0.394,0.408,0.014
+Table 4,Linear regression,TN_rate,0.892,0.898,0.006
+Table 4,Linear regression,PR_AUC,0.495,0.632,0.137
+Table 4,Linear regression,ROC_AUC,0.643,0.766,0.123
+Table 4,One rule,MCC,0.319,0.279,-0.04
+Table 4,One rule,F1,0.465,0.418,-0.047
+Table 4,One rule,accuracy,0.729,0.71,-0.019
+Table 4,One rule,TP_rate,0.383,0.338,-0.045
+Table 4,One rule,TN_rate,0.892,0.89,-0.002
+Table 4,One rule,PR_AUC,0.482,0.422,-0.06
+Table 4,One rule,ROC_AUC,0.637,0.614,-0.023
+Table 4,Artificial neural network,MCC,0.262,0.323,0.061
+Table 4,Artificial neural network,F1,0.483,0.498,0.015
+Table 4,Artificial neural network,accuracy,0.68,0.715,0.035
+Table 4,Artificial neural network,TP_rate,0.428,0.449,0.021
+Table 4,Artificial neural network,TN_rate,0.815,0.846,0.031
+Table 4,Artificial neural network,PR_AUC,0.75,0.574,-0.176
+Table 4,Artificial neural network,ROC_AUC,0.559,0.725,0.166
+Table 4,Naive Bayes,MCC,0.224,0.223,-0.001
+Table 4,Naive Bayes,F1,0.364,0.321,-0.043
+Table 4,Naive Bayes,accuracy,0.696,0.701,0.005
+Table 4,Naive Bayes,TP_rate,0.279,0.226,-0.053
+Table 4,Naive Bayes,TN_rate,0.898,0.929,0.031
+Table 4,Naive Bayes,PR_AUC,0.437,0.581,0.144
+Table 4,Naive Bayes,ROC_AUC,0.589,0.736,0.147
+Table 4,SVM radial,MCC,0.159,0.29,0.131
+Table 4,SVM radial,F1,0.182,0.44,0.258
+Table 4,SVM radial,accuracy,0.69,0.709,0.019
+Table 4,SVM radial,TP_rate,0.122,0.384,0.262
+Table 4,SVM radial,TN_rate,0.967,0.87,-0.097
+Table 4,SVM radial,PR_AUC,0.587,0.588,0.001
+Table 4,SVM radial,ROC_AUC,0.749,0.758,0.009
+Table 4,SVM linear,MCC,0.107,0.296,0.189
+Table 4,SVM linear,F1,0.115,0.404,0.289
+Table 4,SVM linear,accuracy,0.684,0.719,0.035
+Table 4,SVM linear,TP_rate,0.072,0.317,0.245
+Table 4,SVM linear,TN_rate,0.981,0.915,-0.066
+Table 4,SVM linear,PR_AUC,0.594,0.622,0.028
+Table 4,SVM linear,ROC_AUC,0.754,0.766,0.012
+Table 4,k-nearest neighbors,MCC,-0.025,0.0,0.025
+Table 4,k-nearest neighbors,F1,0.148,0.256,0.108
+Table 4,k-nearest neighbors,accuracy,0.624,0.586,-0.038
+Table 4,k-nearest neighbors,TP_rate,0.121,0.253,0.132
+Table 4,k-nearest neighbors,TN_rate,0.866,0.749,-0.117
+Table 4,k-nearest neighbors,PR_AUC,0.323,0.344,0.021
+Table 4,k-nearest neighbors,ROC_AUC,0.493,0.495,0.002
+Table 9,Random forests,MCC,0.418,0.408,-0.01
+Table 9,Random forests,F1,0.585,0.586,0.001
+Table 9,Random forests,accuracy,0.754,0.744,-0.01
+Table 9,Random forests,TP_rate,0.541,0.576,0.035
+Table 9,Random forests,TN_rate,0.855,0.825,-0.03
+Table 9,Random forests,PR_AUC,0.541,0.659,0.118
+Table 9,Random forests,ROC_AUC,0.698,0.794,0.096
+Table 9,Gradient boosting,MCC,0.414,0.413,-0.001
+Table 9,Gradient boosting,F1,0.585,0.572,-0.013
+Table 9,Gradient boosting,accuracy,0.75,0.753,0.003
+Table 9,Gradient boosting,TP_rate,0.55,0.531,-0.019
+Table 9,Gradient boosting,TN_rate,0.845,0.859,0.014
+Table 9,Gradient boosting,PR_AUC,0.673,0.674,0.001
+Table 9,Gradient boosting,ROC_AUC,0.792,0.784,-0.008
+Table 9,SVM radial,MCC,0.348,0.354,0.006
+Table 9,SVM radial,F1,0.543,0.49,-0.053
+Table 9,SVM radial,accuracy,0.72,0.736,0.016
+Table 9,SVM radial,TP_rate,0.519,0.412,-0.107
+Table 9,SVM radial,TN_rate,0.816,0.892,0.076
+Table 9,SVM radial,PR_AUC,0.494,0.643,0.149
+Table 9,SVM radial,ROC_AUC,0.667,0.762,0.095
+Table 11,"LR, EF + creatinine + month",MCC,0.616,0.622,0.006
+Table 11,"LR, EF + creatinine + month",F1,0.719,0.724,0.005
+Table 11,"LR, EF + creatinine + month",accuracy,0.838,0.84,0.002
+Table 11,"LR, EF + creatinine + month",TP_rate,0.785,0.67,-0.115
+Table 11,"LR, EF + creatinine + month",TN_rate,0.86,0.921,0.061
+Table 11,"LR, EF + creatinine + month",PR_AUC,0.617,0.805,0.188
+Table 11,"LR, EF + creatinine + month",ROC_AUC,0.822,0.887,0.065
+Table 11,"LR, all features",MCC,0.607,0.556,-0.051
+Table 11,"LR, all features",F1,0.714,0.677,-0.037
+Table 11,"LR, all features",accuracy,0.833,0.812,-0.021
+Table 11,"LR, all features",TP_rate,0.78,0.628,-0.152
+Table 11,"LR, all features",TN_rate,0.856,0.9,0.044
+Table 11,"LR, all features",PR_AUC,0.612,0.756,0.144
+Table 11,"LR, all features",ROC_AUC,0.818,0.863,0.045
